@@ -1,0 +1,15 @@
+{% extends 'users/base.html' %}
+
+{% block content %}
+<div class="text-center">
+    <h1 class="display-4">به سیستم برنامه‌ریزی درسی خوش آمدید</h1>
+    {% if user.is_authenticated %}
+        <p class="lead">سلام {{ user.username }}! آماده برنامه‌ریزی هستید؟</p>
+        <a href="{% url 'profile' %}" class="btn btn-primary btn-lg">پروفایل من</a>
+    {% else %}
+        <p class="lead">برای استفاده از سیستم لطفا وارد شوید یا ثبت‌نام کنید</p>
+        <a href="{% url 'login' %}" class="btn btn-primary btn-lg mx-2">ورود</a>
+        <a href="{% url 'register' %}" class="btn btn-outline-primary btn-lg mx-2">ثبت‌نام</a>
+    {% endif %}
+</div>
+{% endblock %}

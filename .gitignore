@@ -1,0 +1,11 @@
+# .gitignore
+venv/
+*.pyc
+__pycache__/
+*.sqlite3
+*.log
+*.pot
+*.py[co]
+*.swp
+*.db
+*.DS_Store
